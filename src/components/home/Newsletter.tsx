@@ -27,7 +27,7 @@ export function Newsletter() {
     <section className="bg-ivory" aria-labelledby="newsletter-title">
       <div className="container-luxe grid items-center gap-10 py-20 md:grid-cols-[0.9fr_1.1fr] md:gap-16 md:py-28">
         <Reveal className="relative mx-auto w-full max-w-sm md:max-w-none">
-          <SmartImage id={IMG.trayOfGold} alt="Gold jewelry arranged on a mirrored tray" width={800} className="arch aspect-[4/5]" />
+          <SmartImage id={IMG.goldFlowers} alt="Gold flower-shaped clips and pearls on linen" width={800} className="arch aspect-[4/5]" />
           <div className="glass absolute -bottom-6 -right-2 rounded-sm px-6 py-4 shadow-card sm:-right-6">
             <p className="font-display text-4xl text-cocoa-dark">10%</p>
             <p className="text-[11px] uppercase tracking-[0.2em] text-champagne-deep">off your first order</p>

@@ -24,13 +24,13 @@ export function Hero() {
           className="h-full w-full"
         >
           <SmartImage
-            id={IMG.heroHands}
-            alt="Hands adorned with stacked gold bangles and rings"
+            id={IMG.trayOfGold}
+            alt="Gold chains, charms and pendants arranged on a silver tray"
             width={2000}
             priority
             fallbackTone="dark"
             className="h-full w-full bg-cocoa-dark"
-            imgClassName="object-[center_35%]"
+            imgClassName="object-center"
           />
         </motion.div>
       </motion.div>

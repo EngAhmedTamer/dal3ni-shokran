@@ -17,7 +17,6 @@ export const photo = (id: string, width = 900, height?: number) => {
 /** Named photo ids, grouped so they're easy to swap for your own shoots. */
 export const IMG = {
   // Editorial / campaign
-  heroHands: '1756355201570-4437a6e34717',
   portraitBun: '1794265474123-00a156207e83',
   portraitNoir: '1794265473595-13dbd3ad48b0',
   portraitChains: '1598218940656-7126545fd283',
