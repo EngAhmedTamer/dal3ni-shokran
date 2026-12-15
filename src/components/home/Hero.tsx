@@ -34,7 +34,7 @@ export function Hero() {
           />
         </motion.div>
       </motion.div>
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-cocoa-dark/85 via-cocoa-dark/45 to-cocoa-dark/10" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-cocoa-dark/90 via-cocoa-dark/65 to-cocoa-dark/30" />
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-cocoa-dark/60 via-transparent to-transparent" />
 
       <div className="container-luxe flex h-full flex-col justify-center pb-16 pt-10">
