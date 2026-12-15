@@ -1,0 +1,142 @@
+@import '@fontsource/cormorant-garamond/latin-400.css';
+@import '@fontsource/cormorant-garamond/latin-500.css';
+@import '@fontsource/cormorant-garamond/latin-600.css';
+@import '@fontsource/cormorant-garamond/latin-400-italic.css';
+@import '@fontsource/cormorant-garamond/latin-500-italic.css';
+@import '@fontsource/jost/latin-300.css';
+@import '@fontsource/jost/latin-400.css';
+@import '@fontsource/jost/latin-500.css';
+@import '@fontsource/aref-ruqaa/arabic-400.css';
+@import '@fontsource/aref-ruqaa/arabic-700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-cream font-sans font-light text-ink antialiased;
+    overflow-x: clip;
+  }
+  ::selection {
+    @apply bg-champagne-light text-cocoa-dark;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-champagne-deep ring-offset-2 ring-offset-cream;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display font-medium text-cocoa-dark;
+  }
+  /* Cormorant's default old-style figures drop the "3" in DAL3NI below the line */
+  .font-display, h1, h2, h3, h4 {
+    font-variant-numeric: lining-nums;
+  }
+  input, textarea, select {
+    font-size: 16px;
+  }
+}
+
+@layer components {
+  .container-luxe {
+    @apply mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-12;
+  }
+  .eyebrow {
+    @apply text-[11px] font-normal uppercase tracking-luxe text-champagne-deep;
+  }
+
+  /* Buttons — a gold sweep fills from the left on hover */
+  .btn {
+    @apply relative inline-flex min-h-[48px] items-center justify-center gap-2.5 overflow-hidden px-8 text-[12px] font-normal uppercase tracking-[0.22em] transition-colors duration-500 ease-luxe disabled:cursor-not-allowed disabled:opacity-50;
+    isolation: isolate;
+  }
+  .btn::before {
+    content: '';
+    @apply absolute inset-0 -z-10 origin-left scale-x-0 transition-transform duration-500 ease-luxe;
+  }
+  .btn:hover::before {
+    @apply scale-x-100;
+  }
+  .btn-dark {
+    @apply bg-cocoa-dark text-cream;
+  }
+  .btn-dark::before {
+    @apply bg-champagne-deep;
+  }
+  .btn-gold {
+    @apply bg-champagne text-cocoa-dark;
+  }
+  .btn-gold::before {
+    @apply bg-cream;
+  }
+  .btn-outline {
+    @apply border border-cocoa-dark/80 text-cocoa-dark hover:text-cream;
+  }
+  .btn-outline::before {
+    @apply bg-cocoa-dark;
+  }
+  .btn-light {
+    @apply border border-cream/70 text-cream hover:text-cocoa-dark;
+  }
+  .btn-light::before {
+    @apply bg-cream;
+  }
+
+  .link-underline {
+    @apply relative;
+  }
+  .link-underline::after {
+    content: '';
+    @apply absolute -bottom-1 left-0 h-px w-full origin-right scale-x-0 bg-current transition-transform duration-500 ease-luxe;
+  }
+  .link-underline:hover::after,
+  .link-underline.active::after {
+    @apply origin-left scale-x-100;
+  }
+
+  .glass {
+    @apply border border-white/40 bg-cream/60 backdrop-blur-xl;
+  }
+  .glass-dark {
+    @apply border border-white/10 bg-cocoa-dark/40 backdrop-blur-xl;
+  }
+
+  .field {
+    @apply h-12 w-full border-0 border-b border-cocoa/25 bg-transparent px-0 text-cocoa-dark placeholder:text-cocoa-light/60 transition-colors focus:border-champagne-deep focus:outline-none focus:ring-0;
+  }
+
+  .arch {
+    border-radius: 999px 999px 0 0;
+  }
+
+  .shimmer-bg {
+    background: linear-gradient(110deg, #f1e7d6 30%, #f8f1e6 50%, #f1e7d6 70%);
+    background-size: 200% 100%;
+    @apply animate-shimmer;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
